@@ -1046,6 +1046,7 @@
 		"Citadel_PrivateLobby_ShuffleLanesTooltip"					"Randomly assign players within teams to different lanes"
 
 		"Citadel_ServerRegion_0"									"Auto Select Region"
+		"Citadel_ServerRegion_6"									"Dubai"
 		"Citadel_ServerRegion_7"									"Australia"
 		"Citadel_ServerRegion_1"									"US West"
 		"Citadel_ServerRegion_27"									"US North Central"
@@ -1337,7 +1338,6 @@
 		"Citadel_HUD_Koth_TrailingBonus_Friendly"					"Your Trailing Bonus"
 		"Citadel_HUD_Koth_TrailingBonus_Enemy"					"Enemy Trailing Bonus"
 		"Citadel_HUD_Koth_TrailingBonus_Spectator"					"Trailing Team Bonus"
-		"Citadel_HUD_Koth_TrailingBonus_Resists"					"Resists"
 		"Citadel_HUD_CorruptedItemShopSpawn"						"The Broker has opened shop..."
 		"Citadel_HUD_CorruptedItemShopSpawn_Desc"					"Increase the power of your items... if you dare"
 		"Citadel_HUD_CorruptedItemShopRestock"						"The Broker Has Restocked..."
