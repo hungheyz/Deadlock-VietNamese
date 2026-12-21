@@ -949,7 +949,7 @@
 		//-----------------------------------------------------------------------------
 		// Street Brawl Tier5
 		//----------------------------------------------------------------------------- 
-		"upgrade_icarus_wings_desc"		"Khi ở trên không, bạn gây nhiều sát thương hơn và nhận ít sát thương hơn. Cho phép Lướt và Nhảy trên không <span class=\"highlight\">không giới hạn</span>."
+		"upgrade_icarus_wings_desc"		"Khi ở trên không, bạn gây nhiều sát thương hơn. Cho phép Lướt và Nhảy trên không <span class=\"highlight\">không giới hạn</span>."
 		"upgrade_mystical_piano_desc"	"Sau một khoảng trễ ngắn, kẻ địch trong khu vực mục tiêu sẽ bị choáng và cạn thể lực. Sau khi hết choáng, chúng sẽ bị choáng váng tạm thời."
 		"upgrade_nullification_aura_desc"	"Xóa mọi hiệu ứng tích cực và ngăn dùng thể lực cũng như các hiệu ứng hồi máu lên kẻ địch."
 		"upgrade_nullification_aura_deathdamage_desc"	"Gây sát thương phép thuật nặng khi bạn chết."
@@ -972,11 +972,11 @@
 		"upgrade_cloak_of_opportunity_desc"		"Chặn hiệu ứng tiêu cực tiếp theo sẽ gây <span class=\"highlight\">khóa di chuyển, Choáng, Xích, Bất động, Ngủ hoặc Sợ hãi</span> và trở nên <span class=\"highlight\">Không thể cản phá</span>. Đồng thời nhận một <span class=\"highlight\">Lá chắn</span> và {g:citadel_inline_attribute:'MoveSpeed'} cộng thêm"
 		"upgrade_runed_gauntlets_desc"			"Mỗi lần bạn tung cận chiến nặng trúng đích, thời gian hồi chiêu hiện có của bạn được giảm."
 		"upgrade_runed_gauntlets_parry_desc"		"Xuyên qua đỡ đòn."
-		"upgrade_electric_slippers_desc"		"Khi trượt, né đạn, nhận tốc độ bắn và gây sát thương cho kẻ địch xung quanh bạn. <span class=\"diminish\"><br><br>Thời gian hồi chiêu tính riêng cho từng mục tiêu.</span>"
+		"upgrade_electric_slippers_desc"		"Cho phép <span class=\"highlight\">trượt lên dốc</span>. Khi trượt, <span class=\"highlight\">né đạn</span>, nhận <span class=\"highlight\">tốc độ bắn</span> và <span class=\"highlight\">gây sát thương phép thuật lên kẻ địch xung quanh bạn</span>. <span class=\"diminish\"><br><br>Thời gian hồi chiêu tính riêng cho từng mục tiêu.</span>"
 		"upgrade_prism_blast_desc"				"Bạn bước vào trạng thái hư không và trở nên <span class=\"highlight\">không thể bị chọn làm mục tiêu và bất tử</span> trong thời gian ngắn, trong lúc đó các tia laser bắn ra và xoay quanh bạn."
 		"upgrade_unstable_concoction_desc"		"Uống một loại thuốc giúp bạn <span class=\"highlight\">Không thể cản phá</span> và tăng <span class=\"highlight\">tốc độ, máu, sát thương phép thuật và vũ khí</span>. Sau một thời gian ngắn <span class=\"highlight\">bạn chết và phát nổ</span>, làm choáng kẻ địch ở gần và gây sát thương dựa trên máu tối đa của bạn. Chết theo cách này giảm thời gian hồi sinh của bạn <span class=\"highlight\">{s:RespawnTimeMod}%</span>."
 		"upgrade_shivas_bracelet_desc"			"Kỹ năng được cường hóa được <span class=\"highlight\">giảm thời gian hồi chiêu</span> và nhận <span class=\"highlight\">Sức mạnh phép thuật</span>. Khi kỹ năng gây sát thương, <span class=\"highlight\">đóng băng</span> mục tiêu và gây <span class=\"highlight\">sát thương cộng thêm</span>. <span class=\"diminish\"><br><br>Thời gian hồi chiêu tính riêng cho từng mục tiêu.</span>"
-		"upgrade_shadow_strike_desc"			"Trở nên <span class=\"highlight\">Tàng hình</span> khi <span class=\"highlight\">dùng thể lực</span> mà không có tầm phát hiện. Thực hiện <span class=\"highlight\">đòn cận chiến</span> khi đang tàng hình sẽ khiến bạn <span class=\"highlight\">đánh cắp kháng đạn và kháng phép thuật</span> của chúng và gây <span class=\"highlight\">sát thương theo thời gian</span>."
+		"upgrade_shadow_strike_desc"			"Trở nên <span class=\"highlight\">tàng hình</span> khi <span class=\"highlight\">dùng thể lực</span> mà không có tầm phát hiện. <br><br><span class=\"highlight\">Đòn cận chiến</span> tiếp theo của bạn sẽ khiến bạn <span class=\"highlight\">đánh cắp kháng đạn và kháng phép thuật</span> và gây <span class=\"highlight\">sát thương theo thời gian</span>."
 		"upgrade_omnicharge_pendant_desc"		"Cường hóa bất kỳ kỹ năng chủ động không phải tuyệt chiêu với <span class=\"highlight\">Lượt dùng kỹ năng cộng thêm</span>. Kỹ năng vốn đã nhiều lượt dùng nhận nhiều lượt cộng thêm hơn."
 		"upgrade_omnicharge_pendant_charges"	"Lượt dùng cộng thêm"
 
