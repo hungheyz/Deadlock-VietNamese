@@ -5995,6 +5995,8 @@
 		"Citadel_Hideout_HeavyCrate"		"Hold {g:citadel_binding:'AbilityMelee'} to break with heavy melee"
 		"Citadel_Hideout_Inspect"		"Nhấn {g:citadel_binding:'Interact'} để Kiểm tra"	
 		"Citadel_Hideout_Inspect_Hold"		"Giữ {g:citadel_binding:'Interact'} để Kiểm tra"
+		"Citadel_Hideout_SpikedEggnog"		"Nhấn {g:citadel_binding:'Interact'} để uống Sữa trứng"
+		"Citadel_Hideout_MusicBox"		"Nhấn {g:citadel_binding:'Interact'} để mở Hộp nhạc"
 		"citadel_keybind_hideout_use"					"Interact with Hideout object"
 		"citadel_keybind_hideout_news"					"Show recent news"
 		"citadel_keybind_hideout_cancel_matchmaking"	"Cancel matchmaking"
