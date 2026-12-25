@@ -963,7 +963,33 @@
 		"Citadel_Survey_Question_HeroUtility"					"How good is this hero at <span class=\"playAsHighlight\"><b>non-cc utility or allied healing</b></span>?"
 		"Citadel_Survey_Question_HeroUtility_LowLabel"			"Awful"
 		"Citadel_Survey_Question_HeroUtility_HighLabel"			"Great"
+		"Citadel_Survey_Question_ChristmasBrokerRanked"				"Cá nhân bạn có thích việc Người môi giới Giáng sinh xuất hiện trong chế độ Xếp hạng không?"
+		"Citadel_Survey_Question_ChristmasBrokerRanked_LowLabel"	"Không thích"
+		"Citadel_Survey_Question_ChristmasBrokerRanked_HighLabel"	"Thích"
 
+		"Citadel_Survey_Question_ChristmasBrokerNormal"				"Cá nhân bạn có thích việc Người môi giới Giáng sinh xuất hiện trong Chế độ tiêu chuẩn không?"
+		"Citadel_Survey_Question_ChristmasBrokerNormal_LowLabel"	"Không thích"
+		"Citadel_Survey_Question_ChristmasBrokerNormal_HighLabel"	"Thích"
+
+		"Citadel_Survey_Question_ChristmasBrokerBrawl"				"Cá nhân bạn có thích việc Người môi giới Giáng sinh xuất hiện trong chế độ Brawl không?"
+		"Citadel_Survey_Question_ChristmasBrokerBrawl_LowLabel"		"Không thích"
+		"Citadel_Survey_Question_ChristmasBrokerBrawl_HighLabel"	"Thích"
+
+		"Citadel_Survey_Question_SimpleEventsRanked"				"Bạn có thích việc các sự kiện đơn giản khác xuất hiện trong chế độ Xếp hạng không?"
+		"Citadel_Survey_Question_SimpleEventsRanked_LowLabel"		"Không thích"
+		"Citadel_Survey_Question_SimpleEventsRanked_HighLabel"		"Thích"
+
+		"Citadel_Survey_Question_SimpleEventsNormal"				"Bạn có thích việc các sự kiện đơn giản khác xuất hiện trong Chế độ tiêu chuẩn không?"
+		"Citadel_Survey_Question_SimpleEventsNormal_LowLabel"		"Không thích"
+		"Citadel_Survey_Question_SimpleEventsNormal_HighLabel"		"Thích"
+
+		"Citadel_Survey_Question_SimpleEventsBrawl"					"Bạn có thích việc các sự kiện đơn giản khác xuất hiện trong chế độ Brawl không?"
+		"Citadel_Survey_Question_SimpleEventsBrawl_LowLabel"		"Không thích"
+		"Citadel_Survey_Question_SimpleEventsBrawl_HighLabel"		"Thích"
+
+		"Citadel_Survey_Question_ChristmasFun"						"Nhìn chung, bản cập nhật Người môi giới Giáng sinh có vui không?"
+		"Citadel_Survey_Question_ChristmasFun_LowLabel"				"Rất chán"
+		"Citadel_Survey_Question_ChristmasFun_HighLabel"			"Rất vui"
 
 		// Book
 		//"Citadel_Book_NotEnoughXP"							"This chapter requires {d:unlock_cost} to unlock, but you only have {d:available_unlocks} available. Play more matches to earn more unlocks."
